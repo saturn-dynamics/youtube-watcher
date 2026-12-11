@@ -1,0 +1,14 @@
+# secrets and local environment
+.env
+.venv/
+
+# personal notes for Claude Code, kept local
+claude.md
+CLAUDE.md
+.claude/
+
+# generated files
+output/
+__pycache__/
+*.pyc
+.DS_Store

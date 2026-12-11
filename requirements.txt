@@ -1,0 +1,6 @@
+anthropic>=2.20.0
+pydantic>=2.14
+python-dotenv>=1.2
+streamlit>=1.68
+youtube-transcript-api>=1.2.6
+yt-dlp>=2026.12.6
